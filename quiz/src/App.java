@@ -27,18 +27,24 @@ public class App {
         String question3 = "The biggest planet in our Solar System is ...";
         String answer3 = "Jupiter";
 
-        String[] questions = {question1, question2, question3};
-        String[] answers = {answer1, answer2, answer3};
+    String question4 = "What gas do plants primarily absorb from the air? ";
+    String answer4 = "Carbon Dioxide";
+    String question5 = "What is the chemical symbol for water?";
+    String answer5 = "H2O";
+
+    String[] questions = {question1, question2, question3, question4, question5};
+    String[] answers = {answer1, answer2, answer3, answer4, answer5};
         String[] userAnswer = new String[questions.length];
 
 
-        //TODO  add the remaining  questions
+    
+
 
         for (int i = 0; i < questions.length; i ++) {
             System.out.println(questions[i]);
             userAnswer[i] = scanner.nextLine();
 
-            if (userAnswer[i].equals(answers[i])) {
+            if (userAnswer[i].trim().equalsIgnoreCase(answers[i].trim())) {
                 score++;
             }
 
@@ -46,7 +52,7 @@ public class App {
 
         System.out.println();
 
-        System.out.println("Your final score is " + score + "/3");
+        System.out.println("Your final score is " + score + "/5");
 
 
         scanner.close();
